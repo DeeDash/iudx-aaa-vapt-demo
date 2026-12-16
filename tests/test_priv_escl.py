@@ -1,5 +1,4 @@
 class TestFunctionLevelAuthorization:
-    """Vertical privilege escalation"""
 
     def test_consumer_cannot_hit_admin_routes(self, consumer_client):
         resp = consumer_client.get("/auth/v1/admin/provider/registrations")
@@ -18,9 +17,6 @@ class TestFunctionLevelAuthorization:
         assert resp.status_code in (401, 403)
 
     def test_consumer_cannot_set_acl_policy(self, consumer_client):
-        # acl/set is a provider-only action. A consumer calling it is a
-        # role check bypass, distinct from the object-ownership IDOR check
-        # in test_object_lvl_authz.py.
         resp = consumer_client.post(
             "/auth/v1/apd",
             json={"name": "Demo", "url": "demo.test.com", "owner": "consumer1@test.com"},
