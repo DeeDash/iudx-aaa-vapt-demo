@@ -29,8 +29,6 @@ tests/
   test_priv_escl.py                  # privilege escalation checks
 ```
 
-## What each file covers
-
 - **conftest.py** — Sets up authenticated clients for each role (admin,
   provider, consumer, anonymous) via Keycloak, plus helpers for token
   inspection and forging test tokens.
