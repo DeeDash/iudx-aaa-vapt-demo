@@ -1,6 +1,5 @@
 class TestFunctionLevelAuthorization:
-    """Vertical privilege escalation: can a lower-privileged or unauthenticated
-    caller reach a route that should require a higher role?"""
+    """Vertical privilege escalation"""
 
     def test_consumer_cannot_hit_admin_routes(self, consumer_client):
         resp = consumer_client.get("/auth/v1/admin/provider/registrations")
