@@ -1,3 +1,7 @@
+## Demo
+
+[![Watch the video](https://img.youtube.com/vi/UGBLgMz8eIE/0.jpg)](https://www.youtube.com/watch?v=UGBLgMz8eIE)
+
 ## Scope
 
 Only the AAA server is in scope. The Resource Server and Catalogue server are explicitly out of scope due to resource limitations of running it locally. It is intended to only be run on self hosted local instances of the AAA server.
