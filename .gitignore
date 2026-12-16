@@ -111,3 +111,5 @@ nb-configuration.xml
 # pip
 .venv
 .env
+tests/__pycache__
+tests/.pytest_cache
